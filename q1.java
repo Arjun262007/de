@@ -48,7 +48,7 @@ class Product {
     }
 }
 
-public class RetailInventory {
+public class q1{
 
     public static void main(String[] args) {
 
